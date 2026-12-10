@@ -1,4 +1,6 @@
-# RestoStock — Prompt para Gerar Sistema SaaS de Estoque para Restaurante
+# RestoStock — Protótipo SaaS para restaurantes
+
+[Abrir protótipo](./index.html)
 
 Este repositório contém um prompt completo para gerar, do zero, um sistema web chamado **RestoStock**.
 
